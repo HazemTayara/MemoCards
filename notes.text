@@ -1,0 +1,5 @@
+Video:
+Name, Duration, Rate, Photo, Level, (Private or Public), video_id
+
+Articel:
+Name, Duration, Rate, Photo, Level, (Private or Public), Text

@@ -1,0 +1,32 @@
+ 1. صفحة تفاصيل اللغة: 
+عدد المتحدثين الأصلين بها
+عدد متعلمين اللغة
+اللغات اللتي يتعلمها متحدثين الأصلين باللغة مع إظهار عدد المستخدمين اللذي يتعلمون كل لغة على حدى: chart with bars
+عدد كل ماتيريال خاص باللغة مع تمييز حسب النوع: Pie chart
+افضل 10 متعلمين يتحدثون بهذه اللغة
+افضل 10 متعلمين للغة
+لغات الأم اللذي يتعلمون اللغة
+
+Rank Name Learning_Languages Total_Mastered_Cards
+Rank | Name | Mother_Language | Total_Mastered_Cards (in the language) | 
+
+
+2. صفحة تفاصيل المستخدم
+اللغات اللتي بتعلمها
+عرض بطاقات كل لغة يتعلمها
+optional: عرض عدد البطافات اللتي يتعلمها واللتي يضيفها على مدار اليوم
+web
+UserController
+StatisticsController
+create_deck_statistics
+StatisticsService
+DeckStatistic
+Card
+CleanupOldStatistics
+Kernel
+
+3. صفحة تفاصيل الأدمن
+عرض اللغات اللتي يتحدثها وفي كل لغة الماصدر اللتي قام هو بإضافتها
+
+4. صفحة البروفايل
+إضافة doughnut chart لتبيين العدد الكلي للماتيريالز اللتي ضافها وأنواعها

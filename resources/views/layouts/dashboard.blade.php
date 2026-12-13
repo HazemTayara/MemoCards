@@ -382,7 +382,7 @@
         <div class="sidebar">
             <div class="sidebar-title">MemoCards</div>
             <nav class="sidebar-nav">
-                <a href="{{ route('admin.home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">
+                <a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">
                     <i class="fas fa-chart-line"></i> Home
                 </a>
                 @if (Auth::user()->role === 'super-admin')

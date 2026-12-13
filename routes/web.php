@@ -19,7 +19,7 @@ use App\Http\Controllers\MaterialController;
 
 Auth::routes(['register' => false]); // Only login
 
-Route::middleware(['admin'])->group(function () {
+Route::middleware(['admin'])->group( function () {
     // Home//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
     Route::get('/home', [HomeController::class, 'index'])->name('home');
     Route::get('/', [HomeController::class, 'index']);
